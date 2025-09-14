@@ -1,0 +1,53 @@
+{
+  "category": "backpack",
+  "products": [
+    {
+      "id": "bp-brandx-28l",
+      "category": "backpack",
+      "brand": "BrandX",
+      "model": "Trek 28L",
+      "name": "BrandX Trek 28L Daypack",
+      "specs": {
+        "capacity_l": 28,
+        "material": "Nylon 420D",
+        "weight_kg": 0.9
+      },
+      "offers": [
+        {
+          "retailer": "IndieGear",
+          "url": "https://example.com/brandx-28l",
+          "priceCents": 9800,
+          "currency": "USD",
+          "condition": "new",
+          "shipping": "2-day",
+          "availability": "In stock",
+          "seenAt": "2025-09-13T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "bp-indie-24l",
+      "category": "backpack",
+      "brand": "IndieGear",
+      "model": "Trail 24L",
+      "name": "IndieGear Trail 24L",
+      "specs": {
+        "capacity_l": 24,
+        "material": "Recycled Polyester",
+        "weight_kg": 0.8
+      },
+      "offers": [
+        {
+          "retailer": "IndieGear",
+          "url": "https://example.com/indie-24l",
+          "priceCents": 6900,
+          "currency": "USD",
+          "condition": "open_box",
+          "shipping": "Standard",
+          "availability": "Online only",
+          "seenAt": "2025-09-13T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "category": "tv",
+  "products": [
+    {
+      "id": "tv-lg-abc55",
+      "category": "tv",
+      "brand": "LG",
+      "model": "ABC55",
+      "name": "LG ABC55 55\" 4K UHD Smart TV",
+      "specs": {
+        "screen_size_in": 55,
+        "resolution": "4k",
+        "panel": "LED"
+      },
+      "offers": [
+        {
+          "retailer": "Amazon",
+          "url": "https://example.com/lg-abc55-amz",
+          "priceCents": 59900,
+          "currency": "USD",
+          "condition": "new",
+          "shipping": "2-day",
+          "availability": "In stock",
+          "seenAt": "2025-09-13T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tv-sam-xyz55",
+      "category": "tv",
+      "brand": "Samsung",
+      "model": "XYZ55",
+      "name": "Samsung XYZ55 55\" 4K UHD Smart TV",
+      "specs": {
+        "screen_size_in": 55,
+        "resolution": "4k",
+        "panel": "QLED"
+      },
+      "offers": [
+        {
+          "retailer": "Best Buy",
+          "url": "https://example.com/sam-xyz55-bb",
+          "priceCents": 54000,
+          "currency": "USD",
+          "condition": "open_box",
+          "shipping": "Pickup",
+          "availability": "Local pickup",
+          "seenAt": "2025-09-13T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tv-tcl-def55",
+      "category": "tv",
+      "brand": "TCL",
+      "model": "DEF55",
+      "name": "TCL DEF55 55\" 4K HDR",
+      "specs": {
+        "screen_size_in": 55,
+        "resolution": "4k",
+        "panel": "LED"
+      },
+      "offers": [
+        {
+          "retailer": "BackMarket",
+          "url": "https://example.com/tcl-def55-bm",
+          "priceCents": 52000,
+          "currency": "USD",
+          "condition": "refurb",
+          "shipping": "Standard",
+          "availability": "Online only",
+          "seenAt": "2025-09-13T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}

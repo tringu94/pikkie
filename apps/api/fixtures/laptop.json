@@ -1,0 +1,53 @@
+{
+  "category": "laptop",
+  "products": [
+    {
+      "id": "lap-acer-514",
+      "category": "laptop",
+      "brand": "Acer",
+      "model": "Aspire 5",
+      "name": "Acer Aspire 5 15\"",
+      "specs": {
+        "ram_gb": 16,
+        "ssd_gb": 512,
+        "cpu": "Intel i5"
+      },
+      "offers": [
+        {
+          "retailer": "Amazon",
+          "url": "https://example.com/acer-a5-amz",
+          "priceCents": 52900,
+          "currency": "USD",
+          "condition": "new",
+          "shipping": "2-day",
+          "availability": "In stock",
+          "seenAt": "2025-09-13T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "lap-len-ideapad",
+      "category": "laptop",
+      "brand": "Lenovo",
+      "model": "IdeaPad 5",
+      "name": "Lenovo IdeaPad 5 14\"",
+      "specs": {
+        "ram_gb": 8,
+        "ssd_gb": 256,
+        "cpu": "AMD Ryzen 5"
+      },
+      "offers": [
+        {
+          "retailer": "Best Buy",
+          "url": "https://example.com/len-idea-bb",
+          "priceCents": 44900,
+          "currency": "USD",
+          "condition": "open_box",
+          "shipping": "Pickup",
+          "availability": "Local pickup",
+          "seenAt": "2025-09-13T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}

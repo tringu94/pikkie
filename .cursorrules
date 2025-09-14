@@ -1,0 +1,9 @@
+# Pikkie MVP — Cursor Guardrails (web-first, search-first, web-wide)
+- Web-first MVP. Core flow: Search → Clarify → Results (Top 5 + comparison + review summary + reasoning).
+- Must support ANY product category via schema-on-read; deeper schemas for TVs, Laptops, Clothing sizing, Small Appliances.
+- Sources: large + niche reliable; respect robots/ToS; show price timestamp + provenance on offers.
+- Top 5 includes: Best Overall, Best Deal, and 3 diverse Alternatives.
+- Review summaries: balanced 2–3 sentences + exactly 3 pros and 3 cons; multi-source when available.
+- Preferences: auto-store per category; edits via natural-language prompt; query-time overrides allowed. No Preferences UI in MVP.
+- Non-functional: P95 (cached) ≤ 2.5s; uncached ≤ 6s; accessible; graceful degradation on partial source failures.
+- Privacy: export/delete preferences; disclose affiliate usage when present.

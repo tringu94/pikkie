@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-error.log*
+apps/api/.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+apps/web/.env.local
+apps/api/.env
+.DS_Store
+*.swp
